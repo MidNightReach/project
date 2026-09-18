@@ -13,4 +13,12 @@ export default defineConfig({
   optimizeDeps: {
     exclude: ['lucide-react'],
   },
+  css: {
+    postcss: {
+      plugins: {
+        "@tailwindcss/postcss": {},
+        autoprefixer: {},
+      },
+    },
+  },
 });
